@@ -656,3 +656,13 @@ body.interest-open { overflow: hidden; }
   *::before,
   *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
 }
+
+/* Center the self-assessment intro within its hero */
+.assessment-hero .major-hero-inner { text-align: center; }
+.assessment-hero .back-link { display: inline-block; }
+.assessment-hero .major-hero h1 { margin-right: auto; margin-left: auto; }
+.assessment-hero .major-intro { margin-right: auto; margin-left: auto; }
+.assessment-hero .major-tags { justify-content: center; }
+
+.assessment-hero h1 { margin-right: auto; margin-left: auto; }
+.assessment-hero .back-link { display: block; width: fit-content; }
