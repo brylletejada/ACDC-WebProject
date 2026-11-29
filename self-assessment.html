@@ -41,7 +41,10 @@
             </fieldset>
             <div class="quiz-actions">
               <button class="outline-button" id="quizBack" type="button">← Back</button>
-              <button class="search-button" id="quizNext" type="submit" disabled>Next →</button>
+              <div class="quiz-next-wrap">
+                <p class="quiz-next-hint" id="quizNextHint">Select an answer to continue</p>
+                <button class="search-button quiz-next" id="quizNext" type="submit" disabled>Next →</button>
+              </div>
             </div>
           </form>
         </div>

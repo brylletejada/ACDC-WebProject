@@ -118,11 +118,14 @@ function renderQuestion() {
       <input type="radio" name="answer" value="${index}" ${answers[current] === index ? "checked" : ""} />
       <span class="quiz-option-letter">${String.fromCharCode(65 + index)}</span>
       <span class="quiz-option-text">${option.text}</span>
+      <span class="quiz-option-check" aria-hidden="true"></span>
     </label>`).join("");
 
   $("#quizBack").disabled = current === 0;
-  $("#quizNext").disabled = answers[current] === null;
+  const hasAnswer = answers[current] !== null;
+  $("#quizNext").disabled = !hasAnswer;
   $("#quizNext").textContent = current === questions.length - 1 ? "See my results →" : "Next →";
+  $("#quizNextHint").hidden = hasAnswer;
 }
 
 function showResults() {
@@ -162,6 +165,11 @@ function showResults() {
 $("#quizOptions").addEventListener("change", event => {
   answers[current] = Number(event.target.value);
   $("#quizNext").disabled = false;
+  $("#quizNextHint").hidden = true;
+  const answered = answers.filter(answer => answer !== null).length;
+  const percent = Math.round((answered / questions.length) * 100);
+  $("#quizPercent").textContent = `${percent}% complete`;
+  $("#quizProgressBar").style.width = `${percent}%`;
 });
 
 $("#quizForm").addEventListener("submit", event => {
