@@ -12,8 +12,8 @@ const majorData = {
     resources: [
       { icon: "▤", title: "IT resume starter", text: "Show technical skills clearly on your first resume.", href: "it-resume.html", save: false },
       { icon: "⌘", title: "Cybersecurity basics", text: "Review simple security terms and safe practices.", href: "cybersecurity-basics.html", save: false },
-      { icon: "◌", title: "Networking vocabulary", text: "Practice common words used in IT support and networks." },
-      { icon: "✦", title: "Technical interview practice", text: "Build confidence before an IT interview." }
+      { icon: "◌", title: "Networking vocabulary", text: "Practice common words used in IT support and networks.", href: "networking-vocabulary.html", save: false },
+      { icon: "✦", title: "Technical interview practice", text: "Build confidence before an IT interview.", href: "technical-interview.html", save: false }
     ],
     opportunities: [
       { type: "Career search", time: "LinkedIn reference", title: "Server Architect / Cybersecurity", company: "LinkedIn", description: "Example search for server architecture and cybersecurity roles.", source: "LinkedIn", sourceUrl: "https://www.linkedin.com/jobs/search/?keywords=server%20architect%20cybersecurity" },
@@ -31,10 +31,10 @@ const majorData = {
       { icon: "✦", title: "Leadership and teams", text: "Practice communication, teamwork, and responsible leadership.", meta: ["1 course", "Self-paced"] }
     ],
     resources: [
-      { icon: "▤", title: "Business resume starter", text: "Organize your strengths for business roles." },
-      { icon: "↗", title: "Pitch practice guide", text: "Practice explaining an idea in a simple way." },
-      { icon: "$", title: "Budget planning worksheet", text: "Try a basic budget for a project or small business." },
-      { icon: "✦", title: "Leadership self-check", text: "Think about the skills you bring to a team." }
+      { icon: "▤", title: "Business resume starter", text: "Organize your strengths for business roles.", href: "business-resume.html", save: false },
+      { icon: "↗", title: "Pitch practice guide", text: "Practice explaining an idea in a simple way.", href: "pitch-practice.html", save: false },
+      { icon: "$", title: "Budget planning worksheet", text: "Try a basic budget for a project or small business.", href: "budget-worksheet.html", save: false },
+      { icon: "✦", title: "Leadership self-check", text: "Think about the skills you bring to a team.", href: "leadership-self-check.html", save: false }
     ],
     opportunities: [
       { type: "Career search", time: "LinkedIn reference", title: "Business Analyst", company: "LinkedIn", description: "Example search for business analysis and planning roles.", source: "LinkedIn", sourceUrl: "https://www.linkedin.com/jobs/search/?keywords=business%20analyst" },
@@ -52,10 +52,10 @@ const majorData = {
       { icon: "▤", title: "Data and algorithms", text: "Use data structures and step-by-step methods to solve problems.", meta: ["2 courses", "5 weeks"] }
     ],
     resources: [
-      { icon: "&lt;/&gt;", title: "Coding starter guide", text: "Review basic programming ideas and vocabulary." },
-      { icon: "◈", title: "Project ideas", text: "Choose a small project to practice your skills." },
-      { icon: "▤", title: "Git and teamwork basics", text: "Learn how developers share and track code." },
-      { icon: "✦", title: "Software interview practice", text: "Prepare for common questions and coding tasks." }
+      { icon: "&lt;/&gt;", title: "Coding starter guide", text: "Review basic programming ideas and vocabulary.", href: "coding-starter.html", save: false },
+      { icon: "▤", title: "Git and teamwork basics", text: "Learn how developers share and track code.", href: "git-teamwork.html", save: false },
+      { icon: "◈", title: "Project ideas", text: "Choose a small project to practice your skills.", href: "project-ideas.html", save: false },
+      { icon: "✦", title: "Software interview practice", text: "Prepare for common questions and coding tasks.", href: "software-interview.html", save: false }
     ],
     opportunities: [
       { type: "Career search", time: "LinkedIn reference", title: "Software Engineer", company: "LinkedIn", description: "Example search for software engineering and entry-level roles.", source: "LinkedIn", sourceUrl: "https://www.linkedin.com/jobs/search/?keywords=software%20engineer" },

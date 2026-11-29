@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Practice common words used in IT support and networks, including devices, addresses, and connection checks." />
+    <title>ACDC | Networking vocabulary</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="icon" href="assets/favicon.ico" />
+    <link rel="stylesheet" href="css/styles.css" />
+    <style>
+      .net-vocab { margin: 0 0 28px; padding: 28px 24px 24px; border: 1px solid #ece7f4; border-radius: 18px; background: #fff; box-shadow: 0 16px 40px rgba(69, 20, 124, .08); }
+      .net-vocab-kicker { margin: 0 0 8px; color: var(--purple); font: 800 11px/1.2 "Montserrat", sans-serif; letter-spacing: .08em; text-transform: uppercase; }
+      .net-vocab-heading { margin: 0 0 8px; color: #111827; font: 800 clamp(24px, 3vw, 32px)/1.1 "Montserrat", sans-serif; letter-spacing: -.03em; }
+      .net-vocab-lead { max-width: 560px; margin: 0 0 22px; color: #475569; }
+      .net-vocab-card { padding: 22px; border-radius: 16px; background: #f3eefe; }
+      .net-vocab-step { margin: 0 0 10px; color: #6b5b86; font-size: 12px; font-weight: 700; }
+      .net-vocab-term { margin: 0; color: #111827; font: 800 clamp(28px, 4vw, 40px)/1.05 "Montserrat", sans-serif; letter-spacing: -.03em; }
+      .net-vocab-definition { margin: 14px 0 0; color: #334155; font-size: 16px; }
+      .net-vocab-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+      .net-vocab-button { min-height: 44px; padding: 10px 18px; border: 2px solid #8b3ff0; border-radius: 9px; color: #fff; background: #8b3ff0; font-weight: 700; }
+      .net-vocab-button:hover { border-color: var(--purple); background: var(--purple); }
+      .net-vocab-button-next { color: #8b3ff0; background: #fff; }
+      .net-vocab-button-next:hover { color: var(--purple); background: #f2ecff; }
+      .net-vocab-definition[hidden], .net-vocab-button[hidden] { display: none; }
+    </style>
+  </head>
+  <body class="it-guide">
+    <header class="topbar">
+      <a class="brand" href="index.html" aria-label="ACDC home"><img class="brand-logo" src="assets/acdc-logo.png" alt="Asian Community Development Center" /></a>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a class="nav-link" href="index.html">Home</a>
+        <a class="nav-link" href="index.html#about-us">About us</a>
+        <a class="nav-link" href="index.html#our-goal">Our goal</a>
+        <a class="nav-link" href="https://acdcco.org/education" target="_blank" rel="noopener">ACDC services</a>
+      </nav>
+      <div class="top-actions">
+        <a class="auth-button auth-button-primary" href="register.html">Register</a>
+        <a class="auth-button auth-button-outline" href="login.html">Sign in</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="it-hero">
+        <a class="back-link it-hero-back" href="information-technology.html">← Back to IT</a>
+        <p class="eyebrow light"><span class="eyebrow-dot"></span> Build your skills</p>
+        <h1>Networking<br />vocabulary.</h1>
+        <p class="it-hero-text">Practice common words used in IT support and networks.</p>
+        <div class="it-tip-row">
+          <div class="it-tip-viewport">
+            <article class="it-tip">
+              <span class="it-tip-icon" aria-hidden="true">⌘</span>
+              <div><h2>Core words</h2><p>Learn the names you will hear in IT support and on a network.</p></div>
+            </article>
+            <article class="it-tip">
+              <span class="it-tip-icon" aria-hidden="true">▣</span>
+              <div><h2>How devices connect</h2><p>See how addresses and paths let devices reach each other.</p></div>
+            </article>
+            <article class="it-tip">
+              <span class="it-tip-icon" aria-hidden="true">★</span>
+              <div><h2>A short self-check</h2><p>Say the meaning, then show the answer and compare.</p></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="cyber-basics">
+        <div class="net-vocab" id="net-vocab">
+          <p class="net-vocab-kicker">Start here</p>
+          <h2 class="net-vocab-heading" id="net-vocab-title">Say the word. Then check the sentence.</h2>
+          <p class="net-vocab-lead">One word appears at a time. Think of the meaning, choose Show answer, then choose Next.</p>
+          <div class="net-vocab-card" aria-live="polite">
+            <p class="net-vocab-step" id="net-vocab-step">Word 1 of 8</p>
+            <p class="net-vocab-term" id="net-vocab-term">Router</p>
+            <p class="net-vocab-definition" id="net-vocab-definition" hidden></p>
+            <div class="net-vocab-actions">
+              <button class="net-vocab-button" id="net-vocab-show" type="button">Show answer</button>
+              <button class="net-vocab-button net-vocab-button-next" id="net-vocab-next" type="button" hidden>Next</button>
+            </div>
+          </div>
+        </div>
+        <div class="cyber-basics-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> Word lists</p>
+          <h2>Read each sentence.</h2>
+          <p>Each definition is one sentence you can say out loud after the practice.</p>
+        </div>
+        <div class="cyber-basics-grid">
+          <article>
+            <span aria-hidden="true">⌘</span>
+            <h3>Devices and addresses</h3>
+            <ul>
+              <li><strong>Router</strong> — A router connects your local network to other networks, including the internet, and sends traffic between them.</li>
+              <li><strong>Switch</strong> — A switch connects devices on the same local network and sends each message to the right device.</li>
+              <li><strong>IP address</strong> — An IP address is the number that identifies a device on a network so other devices can reach it.</li>
+              <li><strong>MAC address</strong> — A MAC address is the hardware ID on a network adapter that identifies that specific device.</li>
+              <li><strong>Gateway</strong> — A gateway is the address your device uses, usually the router, to send traffic off the local network.</li>
+              <li><strong>DNS</strong> — DNS turns a website name into the IP address a computer uses to find that site.</li>
+              <li><strong>DHCP</strong> — DHCP gives a device an IP address and related settings automatically when the device joins a network.</li>
+            </ul>
+          </article>
+          <article>
+            <span aria-hidden="true">▣</span>
+            <h3>Connections and checks</h3>
+            <ul>
+              <li><strong>LAN</strong> — A LAN is the local network that connects devices in one place, such as a home, classroom, or office.</li>
+              <li><strong>WAN</strong> — A WAN is a wide network that links places across a larger area, often by using the internet.</li>
+              <li><strong>SSID</strong> — An SSID is the name of a Wi-Fi network that you see when you choose which network to join.</li>
+              <li><strong>Bandwidth</strong> — Bandwidth is how much data a connection can carry at one time.</li>
+              <li><strong>Firewall</strong> — A firewall watches network traffic and blocks connections that the rules do not allow.</li>
+              <li><strong>Port</strong> — A port is a numbered opening on a device that a specific service uses to send or receive data.</li>
+              <li><strong>Ping</strong> — A ping sends a small message to another device to check whether that device answers.</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section class="homepage-cta content-shell it-cta">
+        <div>
+          <p class="eyebrow light">Ready to enroll?</p>
+          <h2>Continue on the ACDC website.</h2>
+          <p>Open the ACDC signup page to continue with the course.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="light-button" href="https://acdcco.org/signup" target="_blank" rel="noopener">Course signup
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="site-footer">
+      <div class="footer-grid">
+        <div class="footer-brand-block"><img class="footer-logo" src="assets/acdc-logo-light.png" alt="Asian Community Development Center logo" />
+          <p>Asian Community Development Center (ACDC) is a DBA of Asian Pacific and Korean Business Organization Inc., a federally recognized 501(c)(3) nonprofit organization (EIN: 92-3144739). Contributions are tax-deductible to the extent permitted by law.</p></div>
+        <div class="footer-column">
+          <h4>Explore</h4><a href="index.html">Home</a><a href="index.html#about-us">About us</a><a href="index.html#our-goal">Our goal</a><a href="https://acdcco.org/education" target="_blank" rel="noopener">ACDC services</a></div>
+        <div class="footer-column"><h4>Contact</h4><p>2222 South Fraser Street Unit 2<br />Aurora, CO 80014</p><a href="mailto:info@acdcco.org">info@acdcco.org</a>
+          <div class="social-links" aria-label="Social media links">
+            <a class="social-link" href="https://www.instagram.com/acdcco_org/" aria-label="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm0 2a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3H7zm5 3.5A5.5 5.5 0 1 1 6.5 13 5.5 5.5 0 0 1 12 7.5zm0 2A3.5 3.5 0 1 0 15.5 13 3.5 3.5 0 0 0 12 9.5zm5.25-3.25a1.25 1.25 0 1 1-1.25 1.25 1.25 0 0 1 1.25-1.25z"/></svg></a>
+            <a class="social-link" href="https://www.linkedin.com/company/acdcco/" aria-label="LinkedIn" target="_blank" rel="noopener"><span class="social-text">in</span></a>
+            <a class="social-link" href="https://www.facebook.com/AsianCommunityDevelopmentCenter/" aria-label="Facebook" target="_blank" rel="noopener"><span class="social-text">f</span></a>
+            <a class="social-link" href="https://www.youtube.com/@AsianCommunityDevelopmentCente" aria-label="YouTube" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.58 7.19a2.7 2.7 0 0 0-1.9-1.9C17.99 4.75 12 4.75 12 4.75s-5.99 0-7.68.54A2.7 2.7 0 0 0 2.42 7.19 28.93 28.93 0 0 0 2 12a28.93 28.93 0 0 0 .42 4.81 2.7 2.7 0 0 0 1.9 1.9c1.69.54 7.68.54 7.68.54s5.99 0 7.68-.54a2.7 2.7 0 0 0 1.9-1.9A28.4 28.4 0 0 0 22 12a28.4 28.4 0 0 0-.42-4.81zM10 15.5v-7l6 3.5-6 3.5z"/></svg></a>
+            <a class="social-link social-tiktok" href="https://www.tiktok.com/@acdcco" aria-label="TikTok" target="_blank" rel="noopener"><img src="assets/tiktok-logo.png" alt="TikTok" /></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom"><p>© Asian Community Development Center 2026</p></div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase-config.js"></script>
+    <script src="js/profile-options.js"></script>
+    <script src="js/interest-picker.js"></script>
+    <script src="js/session.js"></script>
+    <script>
+      (function () {
+        var terms = [
+          { term: "Router", definition: "A router connects your local network to other networks, including the internet, and sends traffic between them." },
+          { term: "IP address", definition: "An IP address is the number that identifies a device on a network so other devices can reach it." },
+          { term: "MAC address", definition: "A MAC address is the hardware ID on a network adapter that identifies that specific device." },
+          { term: "DNS", definition: "DNS turns a website name into the IP address a computer uses to find that site." },
+          { term: "DHCP", definition: "DHCP gives a device an IP address and related settings automatically when the device joins a network." },
+          { term: "SSID", definition: "An SSID is the name of a Wi-Fi network that you see when you choose which network to join." },
+          { term: "Firewall", definition: "A firewall watches network traffic and blocks connections that the rules do not allow." },
+          { term: "Ping", definition: "A ping sends a small message to another device to check whether that device answers." }
+        ];
+        var index = 0;
+        var step = document.getElementById("net-vocab-step");
+        var termEl = document.getElementById("net-vocab-term");
+        var definitionEl = document.getElementById("net-vocab-definition");
+        var showButton = document.getElementById("net-vocab-show");
+        var nextButton = document.getElementById("net-vocab-next");
+
+        function showTerm() {
+          var item = terms[index];
+          step.textContent = "Word " + (index + 1) + " of " + terms.length;
+          termEl.textContent = item.term;
+          definitionEl.textContent = item.definition;
+          definitionEl.hidden = true;
+          showButton.hidden = false;
+          nextButton.hidden = true;
+        }
+
+        showButton.addEventListener("click", function () {
+          definitionEl.hidden = false;
+          showButton.hidden = true;
+          nextButton.hidden = false;
+          nextButton.focus();
+        });
+
+        nextButton.addEventListener("click", function () {
+          index = (index + 1) % terms.length;
+          showTerm();
+          showButton.focus();
+        });
+
+        showTerm();
+      })();
+    </script>
+  </body>
+</html>
